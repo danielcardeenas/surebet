@@ -5,7 +5,6 @@
 
 # Surebet 💵
 [![GitHub license](https://img.shields.io/github/license/danielcardeenas/surebet)](https://github.com/danielcardeenas/surebet/blob/master/LICENSE)
-[![codebeat badge](https://codebeat.co/badges/7e510d47-8689-49da-abd8-a9a29d106a2b)](https://codebeat.co/projects/github-com-danielcardeenas-surebet-main)
 > Extendible, customizable real-time arbitrage scanning and placing software
 
 ---
